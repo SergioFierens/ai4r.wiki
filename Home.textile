@@ -1,2 +1,2 @@
-[AI4R Wiki]http://wiki.jadeferret.com/Category:AI4R
-[AI4R Home Page]http://ai4r.rubyforge.com
+"AI4R Wiki":http://wiki.jadeferret.com/Category:AI4R
+"AI4R Home Page":http://ai4r.rubyforge.org
