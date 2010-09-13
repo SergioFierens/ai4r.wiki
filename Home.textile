@@ -1,1 +1,2 @@
-Welcome to the ai4r wiki!
+[AI4R Wiki]http://wiki.jadeferret.com/Category:AI4R
+[AI4R Home Page]http://ai4r.rubyforge.com
