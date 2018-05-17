@@ -1,2 +1,2 @@
 
-"AI4R Home Page":http://ai4r.rubyforge.org
+"AI4R Home Page":https://github.com/SergioFierens/ai4r
